@@ -52,6 +52,7 @@ Tools for capturing, organizing, and retrieving information.
 - [OneNote](https://www.onenote.com/) — Microsoft's note-taking platform.
 - [Roam Research](https://roamresearch.com/) — Networked thought and note-taking tool.
 - [Tana](https://tana.inc/) — Structured knowledge management platform.
+- [Highlighter](https://microsoftedge.microsoft.com/addons/detail/highlighter/ooocjgnapglfljdgojdoacjdedpaplhe) — Edge extension for highlighting web pages and keeping annotations locally, with no account and no uploads.
 
 ## Calendars & Scheduling
 
