@@ -70,6 +70,7 @@ Tools for focus, time tracking, and productivity optimization.
 
 - [Clockify](https://clockify.me/) — Time tracking platform.
 - [Forest](https://www.forestapp.cc/) — Focus and distraction reduction application.
+- [minulo](https://minulo.app/en/) — iPhone and Android app that hides Instagram Reels, YouTube Shorts and other short-video feeds while messages and regular videos keep working.
 - [MyOnlineFocus](https://myonlinefocus.top/) — Free, no-signup browser focus toolkit featuring customizable Pomodoro, 52/17, 50/10, and Tabata timers, ambient sounds, and planning matrices.
 - [Pomofocus](https://pomofocus.io/) — Pomodoro technique timer.
 - [RescueTime](https://www.rescuetime.com/) — Productivity analytics and focus tracking.
