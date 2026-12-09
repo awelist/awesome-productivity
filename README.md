@@ -119,6 +119,7 @@ AI-powered tools that support productivity and workflow optimization.
 - [Microsoft Copilot](https://copilot.microsoft.com/) — AI assistant integrated into Microsoft products.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered research and information discovery platform.
 - [NotebookLM](https://notebooklm.google/) — AI-powered notebook and research assistant.
+- [Shelfferry for Framer](https://addons.greatwork.company/framer-shopify) - Shelfferry syncs your Shopify catalog into Framer CMS collections and adds a buy button, a cart and live prices that check out on Shopify.
 
 ## Learning Resources
 
