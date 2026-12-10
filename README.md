@@ -108,6 +108,7 @@ Tools for managing files, documents, and digital assets.
 - [Box](https://www.box.com/) — Enterprise content management platform.
 - [Nextcloud](https://nextcloud.com/) — Self-hosted file collaboration platform.
 - [SharePoint](https://www.microsoft.com/microsoft-365/sharepoint) — Document management and collaboration platform.
+- [Doc Tool Shed](https://doctoolshed.com/) — Fill in document templates and export Word or PDF files in the browser.
 
 ## AI Productivity Tools
 
