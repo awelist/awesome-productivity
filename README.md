@@ -103,6 +103,7 @@ Tools for automating repetitive work and business processes.
 Tools for managing files, documents, and digital assets.
 
 - [Dropbox](https://www.dropbox.com/) — Cloud file storage and collaboration.
+- [Foliowell: PDF Invoices & Documents](https://addons.greatwork.company/wix/pdf-documents) - Foliowell turns Wix orders, form entries and bookings into PDF invoices, packing slips and certificates in your own Word layout.
 - [Google Drive](https://drive.google.com/) — Cloud storage platform.
 - [Microsoft OneDrive](https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage) — Microsoft cloud storage service.
 - [Box](https://www.box.com/) — Enterprise content management platform.
