@@ -38,6 +38,7 @@ Tools for organizing tasks, projects, priorities, and workflows.
 - [Monday.com](https://monday.com/) — Work operating system for teams.
 - [Notion](https://www.notion.so/) — Flexible workspace for projects and documentation.
 - [Taskade](https://www.taskade.com/) — Collaborative workspace for task management, project planning, team collaboration, and AI-powered workflow automation.
+- [Taskhold](https://taskhold.com) - A hosted task list that you and Claude Code, Cursor or Codex share, with a live board that shows each agent's progress.
 - [Todoist](https://todoist.com/) — Personal task and productivity manager.
 - [Trello](https://trello.com/) — Kanban-style project management platform.
 
