@@ -69,6 +69,7 @@ Scheduling and calendar management tools.
 Tools for focus, time tracking, and productivity optimization.
 
 - [Clockify](https://clockify.me/) — Time tracking platform.
+- [Crispwell for Google Docs](https://addons.greatwork.company/docs-writing-style) - A rule-based writing checker for Google Docs that shows exactly which sentences and words make your text hard to read.
 - [Forest](https://www.forestapp.cc/) — Focus and distraction reduction application.
 - [MyOnlineFocus](https://myonlinefocus.top/) — Free, no-signup browser focus toolkit featuring customizable Pomodoro, 52/17, 50/10, and Tabata timers, ambient sounds, and planning matrices.
 - [Pomofocus](https://pomofocus.io/) — Pomodoro technique timer.
