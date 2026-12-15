@@ -121,6 +121,7 @@ AI-powered tools that support productivity and workflow optimization.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered research and information discovery platform.
 - [NotebookLM](https://notebooklm.google/) — AI-powered notebook and research assistant.
 - [Orkas](https://orkas.ai/) — An open-source, local-first desktop workspace for turning project files and a goal into reports and editable presentations with coordinated specialist AI agents.
+- [AutoCat](https://autocatsol.com/) — Free browser suite of 176 utilities for PDF, image, password, QR, text and JSON tasks, plus a Solana token risk scanner; no account, wallet or sign-up.
 
 ## Learning Resources
 
