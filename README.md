@@ -61,6 +61,7 @@ Scheduling and calendar management tools.
 - [Calendly](https://calendly.com/) — Scheduling automation platform.
 - [Fantastical](https://flexibits.com/fantastical) — Calendar and task management application.
 - [Google Calendar](https://calendar.google.com/) — Cloud-based calendar platform.
+- [Hourplot for Google Sheets](https://addons.greatwork.company/sheets-calendar-hours) - Hourplot turns Google Calendar into hours by client, with rates and totals, in Sheets.
 - [Microsoft Outlook Calendar](https://outlook.office.com/) — Calendar and scheduling platform.
 - [Motion](https://www.usemotion.com/) — AI-assisted scheduling and planning.
 - [Reclaim.ai](https://reclaim.ai/) — Smart scheduling and calendar optimization.
