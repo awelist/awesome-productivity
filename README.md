@@ -69,6 +69,7 @@ Scheduling and calendar management tools.
 
 Tools for focus, time tracking, and productivity optimization.
 
+- [BaseHour](https://basehour.com/) — Time tracking with a free plan for unlimited users and offline-capable Android and desktop apps.
 - [Clockify](https://clockify.me/) — Time tracking platform.
 - [Forest](https://www.forestapp.cc/) — Focus and distraction reduction application.
 - [MyOnlineFocus](https://myonlinefocus.top/) — Free, no-signup browser focus toolkit featuring customizable Pomodoro, 52/17, 50/10, and Tabata timers, ambient sounds, and planning matrices.
