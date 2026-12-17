@@ -121,6 +121,7 @@ AI-powered tools that support productivity and workflow optimization.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered research and information discovery platform.
 - [NotebookLM](https://notebooklm.google/) — AI-powered notebook and research assistant.
 - [Orkas](https://orkas.ai/) — An open-source, local-first desktop workspace for turning project files and a goal into reports and editable presentations with coordinated specialist AI agents.
+- [SpokesX](https://www.spokesx.com/) — Web-based AI spokesperson video creation and marketing workspace that organizes brand profiles, reusable AIGC actors, script-driven drafts, upfront credit quotes, and pre-publish review workflows.
 
 ## Learning Resources
 
