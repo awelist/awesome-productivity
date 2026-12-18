@@ -75,6 +75,7 @@ Tools for focus, time tracking, and productivity optimization.
 - [Pomofocus](https://pomofocus.io/) — Pomodoro technique timer.
 - [RescueTime](https://www.rescuetime.com/) — Productivity analytics and focus tracking.
 - [Toggl Track](https://toggl.com/track/) — Time tracking and reporting.
+- [Visual Timer](https://visualtimer.org/) — Free browser-based countdown timer with a shrinking visual circle, full-screen mode and an end-of-time alarm; no sign-up or app install.
 - [Timeular](https://timeular.com/) — Time tracking and productivity insights.
 
 ## Collaboration & Communication
