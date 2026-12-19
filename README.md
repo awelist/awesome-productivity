@@ -98,6 +98,7 @@ Tools for automating repetitive work and business processes.
 - [Power Automate](https://powerautomate.microsoft.com/) — Microsoft workflow automation service.
 - [Zapier](https://zapier.com/) — No-code automation platform.
 - [Pipedream](https://pipedream.com/) — Event-driven workflow automation.
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, inbox handling, booking, and CRM workflow automation with human oversight.
 
 ## Document & File Management
 
