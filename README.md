@@ -70,6 +70,7 @@ Scheduling and calendar management tools.
 Tools for focus, time tracking, and productivity optimization.
 
 - [Clockify](https://clockify.me/) — Time tracking platform.
+- [FocusBlock](https://alapha888.github.io/muse-plugins/focus-block.html) — Microsoft Edge extension that blocks distracting websites by domain or keyword, fully local with no account or uploads; free tier with optional one-time Pro.
 - [Forest](https://www.forestapp.cc/) — Focus and distraction reduction application.
 - [MyOnlineFocus](https://myonlinefocus.top/) — Free, no-signup browser focus toolkit featuring customizable Pomodoro, 52/17, 50/10, and Tabata timers, ambient sounds, and planning matrices.
 - [Pomofocus](https://pomofocus.io/) — Pomodoro technique timer.
