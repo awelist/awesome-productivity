@@ -76,6 +76,7 @@ Tools for focus, time tracking, and productivity optimization.
 - [RescueTime](https://www.rescuetime.com/) — Productivity analytics and focus tracking.
 - [Toggl Track](https://toggl.com/track/) — Time tracking and reporting.
 - [Timeular](https://timeular.com/) — Time tracking and productivity insights.
+- [WebSite Locker](https://websitelocker.app) — Chrome and Edge extension that blocks distracting websites with daily time limits, three lock strengths and a local time ledger.
 
 ## Collaboration & Communication
 
