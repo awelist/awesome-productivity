@@ -51,6 +51,7 @@ Tools for capturing, organizing, and retrieving information.
 - [Notion](https://www.notion.so/) — Notes, databases, and documentation platform.
 - [Obsidian](https://obsidian.md/) — Local-first knowledge management application.
 - [OneNote](https://www.onenote.com/) — Microsoft's note-taking platform.
+- [ReMynd](https://remyndai.com) — Desktop app for macOS and Windows that gives your computer local photographic memory, stored on your computer by default, for you and your AI agents.
 - [Roam Research](https://roamresearch.com/) — Networked thought and note-taking tool.
 - [Tana](https://tana.inc/) — Structured knowledge management platform.
 
