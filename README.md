@@ -70,6 +70,7 @@ Scheduling and calendar management tools.
 Tools for focus, time tracking, and productivity optimization.
 
 - [Clockify](https://clockify.me/) — Time tracking platform.
+- [Focus Sprint](https://zhukovskyi.space/apps/focus-sprint/) — ADHD-friendly focus timer for iOS and Android that starts with 5-minute sprints sized to your current energy, with a body-doubling buddy and an app blocker; works offline with no account.
 - [Forest](https://www.forestapp.cc/) — Focus and distraction reduction application.
 - [MyOnlineFocus](https://myonlinefocus.top/) — Free, no-signup browser focus toolkit featuring customizable Pomodoro, 52/17, 50/10, and Tabata timers, ambient sounds, and planning matrices.
 - [Pomofocus](https://pomofocus.io/) — Pomodoro technique timer.
