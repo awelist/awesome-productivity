@@ -117,6 +117,7 @@ AI-powered tools that support productivity and workflow optimization.
 - [ChatGPT](https://chatgpt.com/) — AI assistant for writing, research, and productivity.
 - [Claude](https://claude.ai/) — AI assistant for knowledge work and analysis.
 - [Gemini](https://gemini.google.com/) — Google's AI assistant platform.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Free 15-language health literacy and clinical reference suite offering 60 browser-private calculators, 52 medical quizzes, 5 AI agent skills, and zero-auth Remote MCP access.
 - [Microsoft Copilot](https://copilot.microsoft.com/) — AI assistant integrated into Microsoft products.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered research and information discovery platform.
 - [NotebookLM](https://notebooklm.google/) — AI-powered notebook and research assistant.
