@@ -132,6 +132,7 @@ Guides, books, courses, and educational resources.
 - [LinkedIn Learning](https://www.linkedin.com/learning/) — Professional development and productivity courses.
 - [Mind Tools](https://www.mindtools.com/) — Productivity and management resources.
 - [Harvard Business Review](https://hbr.org/) — Research and articles on workplace effectiveness.
+- [JLPT Read](https://jlptread.com/words/worksheet) — Distraction-free Japanese graded reading (JLPT N5–N1, Web/iOS/Android) with free no-login furigana converter, KanjiVG stroke-order animations, and printable PDF study worksheets.
 
 ## Communities
 
