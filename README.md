@@ -71,6 +71,7 @@ Tools for focus, time tracking, and productivity optimization.
 
 - [Clockify](https://clockify.me/) — Time tracking platform.
 - [Forest](https://www.forestapp.cc/) — Focus and distraction reduction application.
+- [Moment Timer](https://xort486-max.github.io/moment-timer/) — Free, open-source, no-login browser study timer with 25/50-minute Pomodoro and custom timers, Web Audio ambient sounds, offline PWA support, and a 9:16 study-session share card (PNG).
 - [MyOnlineFocus](https://myonlinefocus.top/) — Free, no-signup browser focus toolkit featuring customizable Pomodoro, 52/17, 50/10, and Tabata timers, ambient sounds, and planning matrices.
 - [Pomofocus](https://pomofocus.io/) — Pomodoro technique timer.
 - [RescueTime](https://www.rescuetime.com/) — Productivity analytics and focus tracking.
