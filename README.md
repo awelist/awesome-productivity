@@ -121,6 +121,7 @@ AI-powered tools that support productivity and workflow optimization.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered research and information discovery platform.
 - [NotebookLM](https://notebooklm.google/) — AI-powered notebook and research assistant.
 - [Orkas](https://orkas.ai/) — An open-source, local-first desktop workspace for turning project files and a goal into reports and editable presentations with coordinated specialist AI agents.
+- [Sofia](https://www.sofia-post.com/en) — AI assistant that turns photos into social media drafts and schedules approved posts across networks.
 
 ## Learning Resources
 
