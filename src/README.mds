@@ -2,8 +2,6 @@ doc "Awesome Productivity" {
   badges []
   | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-  toc = auto
-
   | > A curated list of tools, platforms, workflows, frameworks, learning resources, and communities for improving personal and professional productivity.
   |
   | Productivity is about accomplishing meaningful work efficiently while maintaining focus, organization, collaboration, and wellbeing. Modern productivity systems combine task management, note-taking, automation, communication, knowledge management, and time management to help individuals and teams achieve more with less friction.
@@ -12,6 +10,7 @@ doc "Awesome Productivity" {
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
+toc = auto
   section "Task & Project Management" {
     | Tools for organizing tasks, projects, priorities, and workflows.
     |

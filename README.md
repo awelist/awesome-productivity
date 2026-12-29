@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of tools, platforms, workflows, frameworks, learning resources, and communities for improving personal and professional productivity.
+
+Productivity is about accomplishing meaningful work efficiently while maintaining focus, organization, collaboration, and wellbeing. Modern productivity systems combine task management, note-taking, automation, communication, knowledge management, and time management to help individuals and teams achieve more with less friction.
+
+This list is intended for professionals, students, entrepreneurs, creators, researchers, remote workers, managers, and anyone seeking to improve how they organize, prioritize, and execute work.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Task & Project Management](#task-project-management)
@@ -19,14 +27,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of tools, platforms, workflows, frameworks, learning resources, and communities for improving personal and professional productivity.
-
-Productivity is about accomplishing meaningful work efficiently while maintaining focus, organization, collaboration, and wellbeing. Modern productivity systems combine task management, note-taking, automation, communication, knowledge management, and time management to help individuals and teams achieve more with less friction.
-
-This list is intended for professionals, students, entrepreneurs, creators, researchers, remote workers, managers, and anyone seeking to improve how they organize, prioritize, and execute work.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Task & Project Management
 
