@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of tools, platforms, workflows, frameworks, learning resources, and communities for improving personal and professional productivity.
 
@@ -10,7 +10,7 @@ Productivity is about accomplishing meaningful work efficiently while maintainin
 
 This list is intended for professionals, students, entrepreneurs, creators, researchers, remote workers, managers, and anyone seeking to improve how they organize, prioritize, and execute work.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -40,7 +40,7 @@ Tools for organizing tasks, projects, priorities, and workflows.
 - [Monday.com](https://monday.com/) — Work operating system for teams.
 - [Notion](https://www.notion.so/) — Flexible workspace for projects and documentation.
 - [Taskade](https://www.taskade.com/) — Collaborative workspace for task management, project planning, team collaboration, and AI-powered workflow automation.
-- [Taskhold](https://taskhold.com) - A hosted task list that you and Claude Code, Cursor or Codex share, with a live board that shows each agent's progress.
+- [Taskhold](https://taskhold.com) — A hosted task list that you and Claude Code, Cursor or Codex share, with a live board that shows each agent's progress.
 - [Todoist](https://todoist.com/) — Personal task and productivity manager.
 - [Trello](https://trello.com/) — Kanban-style project management platform.
 
@@ -79,6 +79,7 @@ Tools for focus, time tracking, and productivity optimization.
 - [StudiesTimer](https://studiestimer.com/) — Free web and mobile study timer with customizable Pomodoro, countdown, and stopwatch modes, task tracking, ambient sounds, and live study rooms.
 - [Toggl Track](https://toggl.com/track/) — Time tracking and reporting.
 - [Timeular](https://timeular.com/) — Time tracking and productivity insights.
+- [NoMo](https://nomoinc.co/) – iPhone focus timer that blocks selected apps during sessions and supports recurring weekly blocking schedules.
 
 ## Collaboration & Communication
 
@@ -149,16 +150,16 @@ Communities focused on productivity, organization, and effectiveness.
 
 ## Related Awesome Lists
 
-- [Awesome AI](https://github.com/brandonhimpfen/awesome-ai) — Artificial intelligence tools, frameworks, and resources.
-- [Awesome ChatGPT](https://github.com/brandonhimpfen/awesome-chatgpt) — Tools, prompts, extensions, and resources for ChatGPT.
-- [Awesome ChatGPT Prompts](https://github.com/brandonhimpfen/awesome-chatgpt-prompts) — Prompt collections and productivity workflows.
-- [Awesome Digital Marketing](https://github.com/brandonhimpfen/awesome-digital-marketing) — Marketing tools, platforms, and resources.
-- [Awesome Excel](https://github.com/brandonhimpfen/awesome-excel) — Spreadsheet tools, templates, automation, and analysis resources.
-- [Awesome GitHub](https://github.com/brandonhimpfen/awesome-github) — Tools, workflows, and resources for GitHub users.
-- [Awesome Online Learning](https://github.com/brandonhimpfen/awesome-online-learning) — Platforms and resources for continuous learning.
-- [Awesome Self-Learning](https://github.com/brandonhimpfen/awesome-self-learning) — Resources and strategies for independent learning.
-- [Awesome SaaS](https://github.com/brandonhimpfen/awesome-saas) — Software-as-a-Service platforms and resources.
-- [Awesome Microsoft](https://github.com/brandonhimpfen/awesome-microsoft) — Microsoft products, services, tools, and resources.
+- [Awesome AI](https://github.com/awelist/awesome-ai) — Artificial intelligence tools, frameworks, and resources.
+- [Awesome ChatGPT](https://github.com/awelist/awesome-chatgpt) — Tools, prompts, extensions, and resources for ChatGPT.
+- [Awesome ChatGPT Prompts](https://github.com/awelist/awesome-chatgpt-prompts) — Prompt collections and productivity workflows.
+- [Awesome Digital Marketing](https://github.com/awelist/awesome-digital-marketing) — Marketing tools, platforms, and resources.
+- [Awesome Excel](https://github.com/awelist/awesome-excel) — Spreadsheet tools, templates, automation, and analysis resources.
+- [Awesome GitHub](https://github.com/awelist/awesome-github) — Tools, workflows, and resources for GitHub users.
+- [Awesome Online Learning](https://github.com/awelist/awesome-online-learning) — Platforms and resources for continuous learning.
+- [Awesome Self-Learning](https://github.com/awelist/awesome-self-learning) — Resources and strategies for independent learning.
+- [Awesome SaaS](https://github.com/awelist/awesome-saas) — Software-as-a-Service platforms and resources.
+- [Awesome Microsoft](https://github.com/awelist/awesome-microsoft) — Microsoft products, services, tools, and resources.
 
 ## Contribute
 
