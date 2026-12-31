@@ -39,6 +39,7 @@ Tools for organizing tasks, projects, priorities, and workflows.
 - [Microsoft Planner](https://www.microsoft.com/microsoft-365/planner) — Task management for Microsoft 365.
 - [Monday.com](https://monday.com/) — Work operating system for teams.
 - [Notion](https://www.notion.so/) — Flexible workspace for projects and documentation.
+- [Pin](https://sonnik73.github.io/Pin/) — Offline planner for recurring tasks, habits, notes, and focus sessions on Android and Windows.
 - [Taskade](https://www.taskade.com/) — Collaborative workspace for task management, project planning, team collaboration, and AI-powered workflow automation.
 - [Taskhold](https://taskhold.com) — A hosted task list that you and Claude Code, Cursor or Codex share, with a live board that shows each agent's progress.
 - [Todoist](https://todoist.com/) — Personal task and productivity manager.
