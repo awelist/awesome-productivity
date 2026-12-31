@@ -102,6 +102,7 @@ Tools for automating repetitive work and business processes.
 - [Power Automate](https://powerautomate.microsoft.com/) — Microsoft workflow automation service.
 - [Zapier](https://zapier.com/) — No-code automation platform.
 - [Pipedream](https://pipedream.com/) — Event-driven workflow automation.
+- [Overdrive Lab Agent](https://overdrivelab.com/agents) – Hosted MCP connector for drafting, reviewing, scheduling, and publishing brand-specific social posts through compatible AI apps, with approval controls and support for X, Facebook, Instagram, Threads, and Bluesky.
 
 ## Document & File Management
 
@@ -125,6 +126,7 @@ AI-powered tools that support productivity and workflow optimization.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered research and information discovery platform.
 - [NotebookLM](https://notebooklm.google/) — AI-powered notebook and research assistant.
 - [Orkas](https://orkas.ai/) — An open-source, local-first desktop workspace for turning project files and a goal into reports and editable presentations with coordinated specialist AI agents.
+- [Take Dictation](https://takedictation.com/) – On-device macOS dictation application that inserts spoken English at the active cursor, with configurable voice input, spoken corrections, custom vocabulary, and rule-based text cleanup.
 
 ## Learning Resources
 
