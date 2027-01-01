@@ -43,6 +43,7 @@ Tools for organizing tasks, projects, priorities, and workflows.
 - [Taskhold](https://taskhold.com) — A hosted task list that you and Claude Code, Cursor or Codex share, with a live board that shows each agent's progress.
 - [Todoist](https://todoist.com/) — Personal task and productivity manager.
 - [Trello](https://trello.com/) — Kanban-style project management platform.
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Note-Taking & Knowledge Management
 
